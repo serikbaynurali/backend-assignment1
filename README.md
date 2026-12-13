@@ -81,7 +81,7 @@ Verified application accuracy and error handling across all BMI categories and e
 ## 5. How to Run Locally
 
 1. **Clone the repository:**
-   git clone <YOUR_GITHUB_REPO_URL>
+   git clone (https://github.com/serikbaynurali/backend-assignment1)
    cd bmi-calculator
 
 2. **Install dependencies:**
@@ -91,7 +91,7 @@ Verified application accuracy and error handling across all BMI categories and e
    node server.js
 
 4. **Access the application:**  
-   Open a web browser and visit `http://localhost:3000`.
+   Open a web browser and visit `http://localhost:7000`.
 
 ---
 
